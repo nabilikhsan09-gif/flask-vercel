@@ -1,0 +1,3 @@
+from flask import Flask, render_tamplate
+
+app = Flask(___name)
